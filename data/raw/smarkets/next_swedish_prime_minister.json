@@ -2736,6 +2736,22 @@
      "best_offer": 8547
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "fetched_at": "2026-11-28T13:46:10Z",
+   "outcomes": [
+    {
+     "label": "Magdalena Andersson",
+     "best_bid": 1111,
+     "best_offer": 1429
+    },
+    {
+     "label": "Ulf Kristersson",
+     "best_bid": 7812,
+     "best_offer": 8475
+    }
+   ]
   }
  ],
  "market_name": "Next Swedish Prime Minister",

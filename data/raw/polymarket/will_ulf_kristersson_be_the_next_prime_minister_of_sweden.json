@@ -2736,6 +2736,22 @@
      "price": 0.189
     }
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "fetched_at": "2026-11-28T13:46:09Z",
+   "outcomes": [
+    {
+     "label": "Yes",
+     "price": 0.8105,
+     "best_bid": 0.802,
+     "best_ask": 0.819
+    },
+    {
+     "label": "No",
+     "price": 0.1895
+    }
+   ]
   }
  ],
  "market_name": "Will Ulf Kristersson be the next Prime Minister of Sweden?",
@@ -2743,5 +2759,5 @@
  "event_name": "Next Prime Minister of Sweden",
  "url": "https://polymarket.com/event/next-prime-minister-of-sweden",
  "odds_format": "probability",
- "volume_usd": 3297362.2691619997
+ "volume_usd": 3363360.0533160004
 }
