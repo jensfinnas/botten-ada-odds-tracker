@@ -1700,6 +1700,16 @@
      "probability": 0.983
     }
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "fetched_at": "2026-12-01T23:19:43Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.983
+    }
+   ]
   }
  ],
  "market_name": "does_S_get_most_votes",
