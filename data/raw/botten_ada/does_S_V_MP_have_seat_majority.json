@@ -1750,6 +1750,16 @@
      "probability": 0.012
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "fetched_at": "2026-12-07T16:31:00Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.012
+    }
+   ]
   }
  ],
  "market_name": "does_S_V_MP_have_seat_majority",
