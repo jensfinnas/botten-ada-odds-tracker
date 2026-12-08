@@ -1760,6 +1760,16 @@
      "probability": 0.295
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "fetched_at": "2026-12-08T16:05:34Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.295
+    }
+   ]
   }
  ],
  "market_name": "is_M_larger_than_SD",
