@@ -1790,6 +1790,16 @@
      "probability": 0.961
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "fetched_at": "2026-12-11T21:35:31Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.961
+    }
+   ]
   }
  ],
  "market_name": "is_KD_above_4_pct",

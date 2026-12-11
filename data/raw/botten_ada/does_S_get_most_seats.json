@@ -1790,6 +1790,16 @@
      "probability": 0.982
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "fetched_at": "2026-12-11T21:35:33Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.982
+    }
+   ]
   }
  ],
  "market_name": "does_S_get_most_seats",
