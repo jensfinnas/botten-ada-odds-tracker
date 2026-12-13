@@ -1810,6 +1810,16 @@
      "probability": 0.232
     }
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "fetched_at": "2026-12-13T19:38:26Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.232
+    }
+   ]
   }
  ],
  "market_name": "is_SD_record_high",
