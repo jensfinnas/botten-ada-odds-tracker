@@ -1830,6 +1830,16 @@
      "probability": 0.689
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "fetched_at": "2026-12-16T00:50:38Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.689
+    }
+   ]
   }
  ],
  "market_name": "does_S_win_but_needs_C_MP_V_to_get_seat_majority",
