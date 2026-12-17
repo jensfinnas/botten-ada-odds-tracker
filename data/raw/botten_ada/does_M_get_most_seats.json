@@ -1840,6 +1840,16 @@
      "probability": 0.005
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "fetched_at": "2026-12-17T11:20:44Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.005
+    }
+   ]
   }
  ],
  "market_name": "does_M_get_most_seats",
