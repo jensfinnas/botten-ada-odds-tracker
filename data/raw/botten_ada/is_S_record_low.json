@@ -1880,6 +1880,16 @@
      "probability": 0.487
     }
    ]
+  },
+  {
+   "date": "2026-12-21",
+   "fetched_at": "2026-12-21T12:28:57Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.487
+    }
+   ]
   }
  ],
  "market_name": "is_S_record_low",
