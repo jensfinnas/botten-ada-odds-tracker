@@ -1900,6 +1900,16 @@
      "probability": 0.282
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "fetched_at": "2026-12-23T11:55:40Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.282
+    }
+   ]
   }
  ],
  "market_name": "does_M_L_KD_SD_get_more_votes_than_C_S_V_MP",
