@@ -1950,6 +1950,16 @@
      "probability": 0.985
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "fetched_at": "2026-12-28T13:48:08Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.985
+    }
+   ]
   }
  ],
  "market_name": "is_MP_above_4_pct",
