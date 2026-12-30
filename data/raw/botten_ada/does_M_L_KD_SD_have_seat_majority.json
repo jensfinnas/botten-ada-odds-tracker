@@ -1970,6 +1970,16 @@
      "probability": 0.275
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "fetched_at": "2026-12-30T12:25:55Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.275
+    }
+   ]
   }
  ],
  "market_name": "does_M_L_KD_SD_have_seat_majority",
