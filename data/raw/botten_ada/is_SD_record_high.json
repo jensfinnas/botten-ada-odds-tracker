@@ -1990,6 +1990,16 @@
      "probability": 0.232
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "fetched_at": "2027-01-01T13:18:23Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.232
+    }
+   ]
   }
  ],
  "market_name": "is_SD_record_high",

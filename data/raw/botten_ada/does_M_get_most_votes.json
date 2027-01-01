@@ -1990,6 +1990,16 @@
      "probability": 0.006
     }
    ]
+  },
+  {
+   "date": "2027-01-01",
+   "fetched_at": "2027-01-01T13:18:23Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.006
+    }
+   ]
   }
  ],
  "market_name": "does_M_get_most_votes",
