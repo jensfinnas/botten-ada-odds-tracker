@@ -2000,6 +2000,16 @@
      "probability": 0.295
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "fetched_at": "2027-01-02T11:50:44Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.295
+    }
+   ]
   }
  ],
  "market_name": "is_M_larger_than_SD",

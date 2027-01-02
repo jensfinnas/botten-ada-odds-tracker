@@ -2000,6 +2000,16 @@
      "probability": 0.002
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "fetched_at": "2027-01-02T11:50:43Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.002
+    }
+   ]
   }
  ],
  "market_name": "does_S_V_MP_have_vote_majority",

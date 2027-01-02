@@ -2000,6 +2000,16 @@
      "probability": 0.985
     }
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "fetched_at": "2027-01-02T11:50:45Z",
+   "outcomes": [
+    {
+     "label": "yes",
+     "probability": 0.985
+    }
+   ]
   }
  ],
  "market_name": "is_MP_above_4_pct",
